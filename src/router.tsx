@@ -6,6 +6,8 @@ export const getRouter = () => {
   return createRouter({
     routeTree,
     scrollRestoration: true,
+    defaultViewTransition: true,
+    defaultPreload: "intent",
     defaultPreloadStaleTime: 0,
   });
 };

@@ -55,6 +55,7 @@ a {
   min-height: 100svh;
   max-width: 34rem;
   flex-direction: column;
+  margin-inline: auto;
   padding: 2rem 1.5rem;
 }
 
@@ -305,4 +306,74 @@ a {
   .link-preview {
     transition: none;
   }
+}
+
+.back-link {
+  display: block;
+  width: fit-content;
+  color: var(--muted-foreground);
+}
+.post {
+  margin-top: 2.5rem;
+  font-size: 0.875rem;
+  line-height: 1.75rem;
+}
+.post > :not(:first-child) {
+  margin-top: 1rem;
+}
+.post h1 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.post h2 {
+  margin-top: 2.5rem;
+  color: var(--muted-foreground);
+}
+.post ul {
+  padding-left: 1.25rem;
+}
+.post strong {
+  font-weight: 600;
+}
+.post code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8125rem;
+}
+.post pre {
+  overflow-x: auto;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.post .diagram {
+  display: block;
+  margin-block: 1.5rem;
+}
+.post svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.portfolio-post {
+  max-width: 40rem;
+}
+.vt-title,
+.post h1 {
+  view-transition-name: post-title;
+}
+.post h1 {
+  width: fit-content;
+}
+.post pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.post h1 .ink-lines {
+  bottom: -12px;
+}
+.post h1 {
+  margin-bottom: 1.75rem;
 }

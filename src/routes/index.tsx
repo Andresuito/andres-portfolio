@@ -1,5 +1,5 @@
 import { IconBrandGithub, IconBrandLinkedin, IconMoon, IconSun } from "@tabler/icons-react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 import { Ink } from "@/components/ink";
@@ -100,11 +100,8 @@ function HomePage() {
       </div>
       <section className="intro">
         <p className="intro-copy intro-copy-following">
-          Based between Spain and the Philippines, I launched{" "}
-          <PreviewLink href="https://abari.ph/" className="highlight-link">
-            abari.ph
-          </PreviewLink>
-          .
+          Based between Spain and the Philippines. I build things for the web, and sometimes write
+          about it.
         </p>
       </section>
       <section className="work-section">
@@ -127,6 +124,15 @@ function HomePage() {
               </PreviewLink>
             );
           })}
+        </div>
+      </section>
+      <section className="work-section">
+        <h2 className="section-title">Writing</h2>
+        <div className="work-list">
+          <Link to="/writing/$slug" params={{ slug: "how-i-code-in-2026" }} className="work-link">
+            <p className="text-small vt-title">How I code in 2026</p>
+            <span className="work-period">Dec 2026</span>
+          </Link>
         </div>
       </section>
       <section className="work-section">

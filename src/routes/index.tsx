@@ -10,13 +10,13 @@ export const Route = createFileRoute("/")({
 });
 
 const posts = [
-  { slug: "why-i-stopped-using-resend", title: "Why I stopped using Resend", date: "Dec 2026" },
+  { slug: "why-i-stopped-using-resend", title: "Why I stopped using Resend", date: "2026" },
   {
     slug: "the-stack-i-keep-coming-back-to",
     title: "The stack I keep coming back to",
-    date: "Dec 2026",
+    date: "2026",
   },
-  { slug: "how-i-code-in-2026", title: "How I code in 2026", date: "Dec 2026" },
+  { slug: "how-i-code-in-2026", title: "How I code in 2026", date: "2026" },
 ];
 
 const ownThing = [

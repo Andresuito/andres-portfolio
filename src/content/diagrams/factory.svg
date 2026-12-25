@@ -13,6 +13,24 @@
   .iso .top { fill: var(--iso-top); stroke: var(--iso-edge); }
   .iso .left { fill: var(--iso-left); }
   .iso .right { fill: var(--iso-right); }
+  .iso .pulse { fill: none; stroke: var(--iso-accent); stroke-width: 2; stroke-dasharray: 7 93; stroke-dashoffset: 7; animation: flow 2.8s linear infinite; }
+  .iso .led { animation: blink 1.8s ease-in-out infinite; }
+  .iso .drop { animation: drop 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  @keyframes flow { to { stroke-dashoffset: -93; } }
+  @keyframes blink { 50% { opacity: 0.25; } }
+  @keyframes drop { from { opacity: 0; transform: translateY(-14px); } }
+  @supports (animation-timeline: view()) {
+    .iso .drop { animation-timeline: view(); animation-range: entry 10% entry 70%; animation-delay: 0s !important; }
+  }
+  .iso .mail { animation: mail 3.6s linear infinite; }
+  @keyframes mail { 0% { opacity: 0; transform: translate(0, 0); } 10% { opacity: 1; } 86% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)); } }
+  @media (prefers-reduced-motion: reduce) {
+    .iso .pulse, .iso .led, .iso .drop, .iso .mail { animation: none; }
+    .iso .pulse { display: none; }
+    .iso .mail { transform: translate(calc(var(--dx) * var(--k)), calc(var(--dy) * var(--k))); }
+  }
+  .iso .logo { fill: var(--iso-ink); stroke: none; }
+  .iso .trace { fill: none; stroke: var(--iso-edge); stroke-width: 1.6; stroke-linejoin: round; }
   .iso .edges, .iso .cable { fill: none; stroke: var(--iso-edge); }
   .iso .etch { fill: none; stroke: var(--iso-etch); }
   .iso .hang { fill: none; stroke: var(--iso-etch); stroke-dasharray: 2 3; }

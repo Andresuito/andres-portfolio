@@ -9,6 +9,16 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
+const posts = [
+  { slug: "why-i-stopped-using-resend", title: "Why I stopped using Resend", date: "Dec 2026" },
+  {
+    slug: "the-stack-i-keep-coming-back-to",
+    title: "The stack I keep coming back to",
+    date: "Dec 2026",
+  },
+  { slug: "how-i-code-in-2026", title: "How I code in 2026", date: "Dec 2026" },
+];
+
 const ownThing = [
   {
     role: "Founder",
@@ -129,10 +139,19 @@ function HomePage() {
       <section className="work-section">
         <h2 className="section-title">Writing</h2>
         <div className="work-list">
-          <Link to="/writing/$slug" params={{ slug: "how-i-code-in-2026" }} className="work-link">
-            <p className="text-small vt-title">How I code in 2026</p>
-            <span className="work-period">Dec 2026</span>
-          </Link>
+          {posts.map((post) => (
+            <Link
+              key={post.slug}
+              to="/writing/$slug"
+              params={{ slug: post.slug }}
+              className="work-link"
+            >
+              <p className="text-small" style={{ viewTransitionName: `post-${post.slug}` }}>
+                {post.title}
+              </p>
+              <span className="work-period">{post.date}</span>
+            </Link>
+          ))}
         </div>
       </section>
       <section className="work-section">

@@ -351,7 +351,7 @@ a {
   display: block;
   margin-block: 1.5rem;
 }
-.post svg {
+.post .diagram svg {
   display: block;
   max-width: 100%;
   height: auto;
@@ -359,10 +359,6 @@ a {
 
 .portfolio-post {
   max-width: 40rem;
-}
-.vt-title,
-.post h1 {
-  view-transition-name: post-title;
 }
 .post h1 {
   width: fit-content;
@@ -376,4 +372,43 @@ a {
 }
 .post h1 {
   margin-bottom: 1.75rem;
+}
+.post h2 .logo {
+  width: 1em;
+  height: 1em;
+  margin-right: 0.5em;
+  vertical-align: -0.15em;
+  fill: currentColor;
+}
+/* Official brand colours (Simple Icons). Cream and lime sit on a dark tile to stay readable. */
+.post h2 .logo-vite {
+  fill: #9135ff;
+}
+.post h2 .logo-typescript {
+  fill: #3178c6;
+}
+.post h2 .logo-react {
+  fill: #61dafb;
+}
+.post h2 .logo-cloudflare {
+  fill: #f38020;
+}
+.post h2 .logo-tailwindcss {
+  fill: #06b6d4;
+}
+.post h2 .logo-tanstack,
+.post h2 .logo-drizzle {
+  width: 1.3em;
+  height: 1.3em;
+  margin: 0 0.4em 0 -0.15em;
+  padding: 0.18em;
+  border-radius: 0.35em;
+  background: var(--foreground);
+  vertical-align: -0.3em;
+}
+.post h2 .logo-tanstack {
+  fill: #ece8d1;
+}
+.post h2 .logo-drizzle {
+  fill: #c5f74f;
 }
